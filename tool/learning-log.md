@@ -266,6 +266,7 @@ Add > Select one.
 Make changes (or don't).  
 Save > Compile always.  
 Grab it and throw it into your game to make an instance of the class.  
+
 Click on the component you've just created and you will see the properties tab on the right.  
 Edit it however you want.  
 Basically, its part of a class for creating X object.  
