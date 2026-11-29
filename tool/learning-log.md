@@ -238,7 +238,58 @@ Logic errors: errors found by the programmer looking for the cause of erroneous 
 * The program runs successfully but doesn't produce the results we want.
 
 Google and Stack Overflow is a programmer's best friend.
+### 11/28/26
+The Day to Learn Blueprinting.  
 
+Before that, hold lmb in the editor and scroll up and down to adjust viewport camera speed (very important since at the lowest, you move like a snail).
+
+[https://www.youtube.com/watch?v=opyV7rhKSFc](https://www.youtube.com/watch?v=opyV7rhKSFc)
+
+C++ can be compiled into a format that is easy for the computer to understand while blueprints have to use a virtual machine, so C++ has higher performance, allowing for high framerate.  
+On the flip side, blueprints can be made much quicker and nonprogrammers can change them easily.  
+
+Ctrl + Space opens the content drawer.  
+
+Things inside the content section are the things saved into your disc.  
+You want to right click there and create a folder and name it Blueprints.  
+Go into the folder and right click and select Blueprint Class.  
+Most of the time, you will use an actor, character, or game mode base parent (think of inheritance) class.  
+The actor class is the most basic one.  
+When creating a blueprint class, prepend it with BP_ to keep things organized.  
+You can grab tabs (like the blueprint tab) and add it to the main editor's tabs.  
+The viewport tab shows the visible portions of your blueprints.  
+
+Adding components  
+---
+In the components tab:  
+Add > Select one.  
+Make changes (or don't).  
+Save > Compile always.  
+Grab it and throw it into your game to make an instance of the class.  
+Click on the component you've just created and you see the properties tab on the right.  
+Edit it however you want.  
+Basically, its a class for creating X object.  
+When you want to create a new instance of that class, drag it onto the level.  
+
+The Event Graph  
+---
+This is the most important part of blueprints.  
+You can remove nodes by right clicking and pressing delete or just pressing delete on them.  
+You can also click and drag your mouse to highlight multiple.  
+To move around the graph, hold rmb and drag.  
+To add events, right click.  
+You will see a billion different functions (have fun learning them all).  
+Click a blueprint and drag it to move it.  
+Can also drag multiple around.  
+
+Ending at 7:15 in the video.  
+
+Current understanding of blueprints:  
+Components are classes which you can drag onto a level to throw in instances of the class.  
+These are literally objects part of the game.  
+For example, if you want to make a enemy, you would create a component (I think?) of it then drag it onto the level multiple times.  
+
+The event graph is the place where you add functionality.  
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
