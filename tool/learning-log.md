@@ -266,9 +266,9 @@ Add > Select one.
 Make changes (or don't).  
 Save > Compile always.  
 Grab it and throw it into your game to make an instance of the class.  
-Click on the component you've just created and you see the properties tab on the right.  
+Click on the component you've just created and you will see the properties tab on the right.  
 Edit it however you want.  
-Basically, its a class for creating X object.  
+Basically, its part of a class for creating X object.  
 When you want to create a new instance of that class, drag it onto the level.  
 
 The Event Graph  
@@ -285,9 +285,9 @@ Can also drag multiple around.
 Ending at 7:15 in the video.  
 
 Current understanding of blueprints:  
-Components are classes which you can drag onto a level to throw in instances of the class.  
-These are literally objects part of the game.  
-For example, if you want to make a enemy, you would create a component (I think?) of it then drag it onto the level multiple times.  
+
+Components are parts of classes that add in visuals, data, and behaviors.  
+If you were to select a static mesh (like a sphere), you can edit its properties then after you drag the class onto the level, it would gain that visual that you've just created and those properties that you set.  
 
 The event graph is the place where you add functionality.  
 <!-- 
