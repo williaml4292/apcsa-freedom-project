@@ -286,7 +286,7 @@ Can also drag multiple around.
 Ending at 7:15 in the video.  
 
 Current understanding of blueprints:  
-
+---
 Components are parts of classes that add in visuals, data, and behaviors.  
 If you were to select a static mesh (like a sphere), you can edit its properties then after you drag the class onto the level, it would gain that visual that you've just created and those properties that you set.  
 
