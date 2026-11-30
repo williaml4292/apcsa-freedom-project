@@ -291,6 +291,29 @@ Components are parts of classes that add in visuals, data, and behaviors.
 If you were to select a static mesh (like a sphere), you can edit its properties then after you drag the class onto the level, it would gain that visual that you've just created and those properties that you set.  
 
 The event graph is the place where you add functionality.  
+### 11/30/26
+Vectors are the simplest and one of the most useful ways in C++ to create a list of data (array).  
+
+The `#include <vector>` header must be present at the top of the page.  
+
+* std::vector<type> name;
+  * Creates a vector.
+ 
+Example:  
+`std::vector<int> listOfInts;`  
+
+The type inside the angle brackets cannot be changed after it is declared.  
+
+To declare a vector with values,  
+`std::vector<type> name = {val1, val2};`
+
+If you don't know what to make as values, you can just use  
+`std::vector<type> name(numOfItems);`  
+to say that this vector will hold `numOfItems` in it.  
+
+To access a specific index of a vector, use `nameOfVector[indexNum]`;  
+
+Vectors are 0-indexed.  
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
