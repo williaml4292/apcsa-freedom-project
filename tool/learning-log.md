@@ -314,6 +314,41 @@ to say that this vector will hold `numOfItems` in it.
 To access a specific index of a vector, use `nameOfVector[indexNum]`;  
 
 Vectors are 0-indexed.  
+
+### 12/5/26
+Continuation of 11/28/26
+
+In the Event Graph
+---
+* Event Begin Play block
+  * An event that starts when the game begins (for that actor).
+  * If the actor is placed in the world, then it begins upon pressing play.
+  * If the actor is dynamically spawned (conditionally placing objects, items, or enemies at runtime rather than being preplaced), it also runs.
+
+Drag the arrows around to create a new node.
+
+The Print String node prints a String to the top left upon pressing play for a set amount of time (default is 2 seconds).  
+Calling multiple of them will "fire" them separately and stack them on top of each other.  
+This is primarily useful for debugging (printing properties of objects).  
+
+You can pull components onto the graph in order to get their references and properties.  
+Simply drag their arrow and search for the property you want.  
+Like GetWorldScale is the scale of the object.  
+It can be linked to things that want a parameter (like the Print String node wanting a String).  
+Since it's by default a vector, it automatically converts it into text that can be thrown into a Print String node.  
+This allows you to print the properties of objects using the Print String node.  
+
+Each node can only be linked once.  
+Trying to link to another just overrides the first.  
+
+Making changes using blueprints overrides properties initially set.  
+Like using Set Material doesn't affect viewport or what you initially see but if you run the game, it changes material.  
+
+Other:  
+Making changes with R (scaling) doesn't seem to work proportionally if you use diagonal scaling.  
+
+Ending at 10:49.  
+
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
