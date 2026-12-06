@@ -349,6 +349,10 @@ Making changes with R (scaling) doesn't seem to work proportionally if you use d
 
 Ending at 10:49.  
 
+Having a ton of nodes get messy really quickly.  
+You can select a bunch of nodes and press collapse.  
+It turns them all into a single node, clearing space.  
+Probably allows you to use them like methods.  
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
