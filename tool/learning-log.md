@@ -353,6 +353,27 @@ Having a ton of nodes get messy really quickly.
 You can select a bunch of nodes and press collapse.  
 It turns them all into a single node, clearing space.  
 Probably allows you to use them like methods.  
+### 12/7/26
+You can change the amount of items in a vector using .push_back or .pop_back().
+```cpp
+.push_back();  
+vectorName.push_back(X);  
+// Pushes X to the end of the vector.  
+names.push_back(“Jimmy”);  
+.pop_back()  
+vectorName.pop_back();  
+// Removes the element at the end of the vector.  
+names.pop_back();  
+```
+std::endl vs \n
+
+They both create a new line but std::endl flushes the buffer (prints everything in the buffer immediately rather than waiting for it to be full or for the program to finish).
+
+This means that std::endl causes individual lines to be output slightly faster than \n but printing all lines will be slower.
+
+If you need an individual line to be printed out immediately, use endl, but it is known to crash certain systems.
+
+
 <!-- 
 * Links you used today (websites, videos, etc)
 * Things you tried, progress you made, etc
