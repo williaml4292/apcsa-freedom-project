@@ -371,8 +371,28 @@ They both create a new line but std::endl flushes the buffer (prints everything 
 
 This means that std::endl causes individual lines to be output slightly faster than \n but printing all lines will be slower.
 
-If you need an individual line to be printed out immediately, use endl, but it is known to crash certain systems.
-
+If you need lines to be printed out immediately (this line and everything before), use endl, but it is known to crash certain systems.
+### 12/13/26
+* The construction script
+  * Runs whenever the blueprint is placed or modified.
+  * This affects what's shown in the viewport.
+  * The blueprint instance is also changed even without pressing play.
+  * Print String from the construction script only appears in the output log.
+  * This is rarely ever used and is mostly used by level designers for dynamic prefabs.
+ 
+* The Event Tick block
+  * This runs on every single tick (frame).
+  * Since this is the case, it can run anywhere from 30 (fps) to 300 (fps) per second.
+    * So, we have to use this block sparingly and avoid big computations, especially when we have many instances of this blueprint.
+  * This is mainly used for counters and other things that must occur each tick while the game is running.
+      
+* ` opens console
+  * stat fps | sets display fps to true/false.
+  * t.MaxFPS X | sets the max fps to X.
+    * Setting X equal to 0 unlocks the fps (or at least it should).
+    * This also affects the fps in the editor.
+   
+15:25
 
 <!-- 
 * Links you used today (websites, videos, etc)
