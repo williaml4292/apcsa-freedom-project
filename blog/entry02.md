@@ -1,7 +1,16 @@
 # Entry 2
-##### X/X/XX
+##### 12/14/26
 
-Text
+### Content
+
+### EDP
+
+### Skills
+
+####
+
+####
+
 
 [Previous](entry01.md) | [Next](entry03.md)
 
